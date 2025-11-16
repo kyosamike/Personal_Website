@@ -1,0 +1,22 @@
+.container{
+    max-width: 1000px;
+    padding: 20px;
+    margin: 40px;
+}
+
+.boi-section{
+    text-align: center;
+    border-radius: 10px;
+    padding: 29px;
+    background-color: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.profile-pic{
+    width: 150px;
+    height: 150px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #eee;
+}
